@@ -82,9 +82,43 @@ I have published production apps on Google Play and developed IoT and automation
 
 ## 📌 Featured Projects
 
-### ⚡ IoT Monitoring System (ESP32 / RP2040)
+### ⚡ Aur: IoT Monitoring System - PC Remote & BT (ESP32 / RP2040)
 - Sensor-based monitoring with MQTT and dashboard  
 - Embedded firmware + Android companion app  
+
+#### 🔥 KEY FEATURES
+
+- 1. PRO BLUETOOTH PC & TV REMOTE (DRIVERLESS)
+• Wireless QWERTY Keyboard: Type text directly into your PC, Mac, Linux, or Android TV.
+• Live Typing Mode: Streams characters to your computer in real time as you type.
+• System Modifier Toggles: Easy 1-tap toggles for CTRL, SHIFT, ALT, and WIN/CMD for shortcut combos like CTRL + C or WIN + E.
+• Instant Shortcuts: Launch Task Manager, Spotlight Search, Screenshot, Lock Screen, and Close Window with a single tap.
+• Driverless Native Connection: Uses standard Android Bluetooth HID Zero software installation required on your computer!
+
+- 2. MULTI-TOUCH TRACKPAD & MOUSE
+• Smooth Cursor Movement: Fluid 1-finger mouse navigation with adjustable sensitivity (0.5x to 3.0x).
+• Multi-Touch Gestures:
+◦ 1-Finger Tap = Left Click
+◦ 2-Finger Tap = Right Click
+◦ 2-Finger Drag / Scroll Bar = Smooth Vertical Scroll Wheel
+• Drag-Lock Button (✋): Hold click state to drag windows or select text effortlessly.
+
+- 3. CUSTOM CANVAS REMOTE (DRAG & DROP)
+• Design Your Own Remote: Drag, drop, resize, and color-code custom buttons on an interactive canvas.
+• 4 Versatile Button Modes:
+i. Press & Release Mode: Sends separate commands on press vs release (ideal for momentary controls).
+ii. Tap Mode: Instant 1-click command execution.
+iii. Repeat Mode: Sends continuous repeated commands while held down (with speed slider from 50ms to 1000ms).
+iv. Toggle Mode: Visual ON/OFF state indicators with alternating command payloads.
+• Multi-Device Target Switching: Quick-switch between paired Bluetooth IoT devices on the fly.
+
+- 4. SMART HOME & ENERGY DASHBOARD
+• BLE & MQTT Automation: Connect and control smart relays, switches, and IoT microcontrollers (ESP32, Arduino, Raspberry Pi).
+• Real-Time Sensor Monitoring: Monitor temperature, humidity, light, and power consumption telemetry stored locally in Room DB.
+
+- 5. 100% OFFLINE, PRIVATE & SECURE
+• Direct Bluetooth Communication: Works completely offline without needing active internet or external servers.
+• Privacy First: Your typed text, mouse gestures, and custom remote configurations stay 100% local on your phone.
 
 👉 MCU:
   - ESP32: https://github.com/pnrt/esp32-home-iot

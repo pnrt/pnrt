@@ -86,7 +86,7 @@ I have published production apps on Google Play and developed IoT and automation
 - Sensor-based monitoring with MQTT and dashboard  
 - Embedded firmware + Android companion app  
 
-#### 🔥 KEY FEATURES
+#### KEY FEATURES:
 
 - 1. PRO BLUETOOTH PC & TV REMOTE (DRIVERLESS)
 • Wireless QWERTY Keyboard: Type text directly into your PC, Mac, Linux, or Android TV.
@@ -147,7 +147,7 @@ Download : https://play.google.com/store/apps/details?id=com.pankajkumarrout.hom
 ### 🏫 Lexi Flow: Learn Words Smart <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,materialui" height="24" align="absmiddle" alt="Skill Icons" />
 Lexi Flow is your intelligent vocabulary learning companion that helps you expand your word knowledge through engaging, science-backed methods.
 
-KEY FEATURES:
+#### KEY FEATURES:
 - Smart Flashcards: Swipe through vocabulary cards with definitions, examples, and pronunciation
 - Scan-to-Deck: Use your camera to instantly recognize and add words from books, papers, or screenshots
 - AI Smart Explanations: Get deep insights, memory tricks, and real-world examples for any word powered by Gemini AI

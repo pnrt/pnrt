@@ -128,10 +128,16 @@ iv. Toggle Mode: Visual ON/OFF state indicators with alternating command payload
 👉 Play store: https://play.google.com/store/apps/details?id=com.pankajkumarrout.homeiot
 
 <p align="left">
-  <img src="https://pnrt.github.io/home-iot-privacy/screen_1_01.png" width="150">
-  <img src="https://pnrt.github.io/home-iot-privacy/screen_2_01.png" width="150">
-  <img src="https://pnrt.github.io/home-iot-privacy/screen_3_01.png" width="150">
-  <img src="https://pnrt.github.io/home-iot-privacy/screen_4_01.png" width="150">
+  <img src="https://raw.githubusercontent.com/pnrt/home-iot-public-assets/refs/heads/main/sc1.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/home-iot-public-assets/refs/heads/main/sc2.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/home-iot-public-assets/refs/heads/main/sc3.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/home-iot-public-assets/refs/heads/main/sc4.png" width="24%">
+</p>
+<p align="left">
+  <img src="https://raw.githubusercontent.com/pnrt/home-iot-public-assets/refs/heads/main/sc5.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/home-iot-public-assets/refs/heads/main/sc6.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/home-iot-public-assets/refs/heads/main/sc7.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/home-iot-public-assets/refs/heads/main/sc8.png" width="24%">
 </p>
 
 #### 🎛️ RP2040-Zero Dynamic Macropad: https://github.com/pnrt/RP2040-Zero-Dynamic-Macropad

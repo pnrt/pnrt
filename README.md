@@ -82,7 +82,7 @@ I have published production apps on Google Play and developed IoT and automation
 
 ## 📌 Featured Projects
 
-### ⚡ Aur: IoT Monitoring System - PC Remote & BT (ESP32 / RP2040)
+### ⚡ Aur: IoT Monitoring System - PC Remote & BT (ESP32 / RP2040) <img src="https://skillicons.dev/icons?i=cpp,androidstudio,kotlin,materialui" height="24" align="absmiddle" alt="Skill Icons" />
 - Sensor-based monitoring with MQTT and dashboard  
 - Embedded firmware + Android companion app  
 

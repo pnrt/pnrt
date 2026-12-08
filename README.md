@@ -50,7 +50,33 @@ I have published production apps on Google Play and developed IoT and automation
   <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-13-53-36_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
 </p>
 
-
+<p align="center">
+  Inventory OS Android and Desktop
+</p>
+<p align="left">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot%202026-12-08%20110822.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot%202026-12-08%20110848.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot%202026-12-08%20110902.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot%202026-12-08%20110917.png" width="24%">
+</p>
+<p align="left">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot%202026-12-08%20110930.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot%202026-12-08%20110942.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot%202026-12-08%20111005.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot%202026-12-08%20111018.png" width="24%">
+</p>
+<p align="left">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot_20261208_110019.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot_20261208_110041.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot_20261208_110050.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot_2026-12-08-11-00-14-86_17ef948d41ffd661bc9fdd06caafe3b4.jpg.jpeg" width="24%">
+</p>
+<p align="left">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot_20261208_110110.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot_20261208_110130.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot_20261208_110304.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot_20261208_110315.png" width="24%">
+</p>
 
 ## 📌 Featured Projects
 

@@ -123,7 +123,7 @@ iv. Toggle Mode: Visual ON/OFF state indicators with alternating command payload
 MCU:
   - ESP32: https://github.com/pnrt/esp32-home-iot
 
-Android Repo: https://github.com/pnrt/home-iot (🔒private)
+Android Repo: https://github.com/pnrt/home-iot (private)
 
 Download : https://play.google.com/store/apps/details?id=com.pankajkumarrout.homeiot
 
@@ -175,7 +175,7 @@ Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.lexi
 
 ---
 
-### 💸 Money Mate: Expense Tracker
+### 💸 Money Mate: Expense Tracker <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,materialui" height="24" align="absmiddle" alt="Skill Icons" />
 Master your money with Money Mate, the ultimate personal finance tracker and budget app. We combine automated expense tracking, intelligent daily budgeting, and a unique "financial conscience" to help you spend smarter and save money.
 
 Whether you want to track your monthly budget, expose hidden subscriptions, or stop impulse buying, Money Mate is the only money manager you need.
@@ -207,12 +207,12 @@ Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.appr
 
 ---
 
-### 🏠 Home Tenant Management App (Android)
+### 🏠 Home Tenant Management App (Android) <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,materialui" height="24" align="absmiddle" alt="Skill Icons" />
 - Property & tenant management system  
 - Built with Kotlin, Jetpack Compose, Room, Firebase  
 - 📱 Published on Google Play  
 
-👉 Repo: https://github.com/pnrt/home-2 (🔒private)
+👉 Repo: https://github.com/pnrt/home-2 (private)
 
 👉 Play Store: https://play.google.com/store/apps/details?id=com.pankajkumarrout.home2
 
@@ -226,7 +226,7 @@ Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.appr
 
 ---
 
-### 📆 Social Media Scheduler (Qt C++)
+### 📆 Social Media Scheduler (Qt C++) <img src="https://skillicons.dev/icons?i=cpp,qt,cmake,materialui" height="24" align="absmiddle" alt="Skill Icons" />
 - Desktop app to schedule posts automatically  
 - Built with Qt C++, REST APIs, scheduling engine  
 

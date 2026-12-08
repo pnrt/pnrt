@@ -212,9 +212,9 @@ Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.appr
 - Built with Kotlin, Jetpack Compose, Room, Firebase  
 - 📱 Published on Google Play  
 
-👉 Repo: https://github.com/pnrt/home-2 (private)
+Repo: https://github.com/pnrt/home-2 (private)
 
-👉 Play Store: https://play.google.com/store/apps/details?id=com.pankajkumarrout.home2
+Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.home2
 
 <p align="left">
   <img src="https://pnrt.github.io/home-2-public-assets/screen_10_8.png" width="150">
@@ -226,7 +226,7 @@ Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.appr
 
 ---
 
-### ⚡ Content Agent Qt: AI Social Media Orchestration Center
+### ⚡ Content Agent Qt: AI Social Media Orchestration Center <img src="https://skillicons.dev/icons?i=cpp,qt,cmake,materialui" height="24" align="absmiddle" alt="Skill Icons" />
 This application is a fully automated, multi-agent AI system designed to scrape web content, research topics, write platform-optimized social media posts, and automatically publish them on your behalf.
 
 It features a sleek Streamlit web interface, a professional PySide6 Qt desktop application, and an independent continuous background worker that handles the exact timing of your publications.
@@ -240,7 +240,7 @@ Key Features
 - Live Status Monitor: The UI reads a "heartbeat" file to let you know if your background worker is active or offline, and includes a live error scanner so you never miss a failed post.
 - Professional Qt Desktop App: A native PySide6 application with dark/light themes, resizable panels, and system tray integration.
 
-Repo: https://github.com/pnrt/content-agent-qt <img src="https://skillicons.dev/icons?i=cpp,qt,cmake,materialui" height="24" align="absmiddle" alt="Skill Icons" />
+Repo: https://github.com/pnrt/content-agent-qt
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/pnrt/content-agent-qt/refs/heads/main/sc_01.png" width=24%>

@@ -32,6 +32,25 @@ I have published production apps on Google Play and developed IoT and automation
   <img src="https://pnrt.github.io/pankaj-rout-public-assets/drawing_02.jpg" width="49%">
 </p>
 
+---
+## ⚒️ Working
+<p align="left">
+  <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-12-23-11_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-12-30-38_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-12-53-12_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-13-08-91_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
+</p>
+<p align="left">
+  <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-13-17-55_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-13-30-32_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-13-45-77_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-13-53-36_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
+</p>
+<p align="center">
+  Prixis One Android Embedded
+</p>
+
+
 ## 📌 Featured Projects
 
 ### ⚡ IoT Monitoring System (ESP32 / RP2040)

@@ -240,7 +240,14 @@ Key Features
 - Live Status Monitor: The UI reads a "heartbeat" file to let you know if your background worker is active or offline, and includes a live error scanner so you never miss a failed post.
 - Professional Qt Desktop App: A native PySide6 application with dark/light themes, resizable panels, and system tray integration.
 
-Repo: https://github.com/pnrt/content-agent-qt
+Repo: https://github.com/pnrt/content-agent-qt <img src="https://skillicons.dev/icons?i=cpp,qt,cmake,materialui" height="24" align="absmiddle" alt="Skill Icons" />
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/pnrt/content-agent-qt/refs/heads/main/sc_01.png" width=24%>
+  <img src="https://raw.githubusercontent.com/pnrt/content-agent-qt/refs/heads/main/sc_02.png" width=24%>
+  <img src="https://raw.githubusercontent.com/pnrt/content-agent-qt/refs/heads/main/sc_03.png" width=24%>
+  <img src="https://raw.githubusercontent.com/pnrt/content-agent-qt/refs/heads/main/sc_04.png" width=24%>
+</p>
 
 ---
 

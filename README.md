@@ -265,6 +265,23 @@ Repo: https://github.com/pnrt/social-scheduler-cpp
 
 ---
 
+### 🖇️ GestureFlow: A Node-Based Automation Engine for Android(private) <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,materialui" height="24" align="absmiddle" alt="Skill Icons" />
+
+A visual, no-code automation app for Android. Users wire together nodes — Bluetooth, gestures, notifications, API calls, conditionals — on a canvas to build workflows that run on their phone, no scripting required.
+
+<p align="center">
+  <img src="https://github.com/pnrt/gesture-flow-public-assets/blob/main/feature.png" width=100%>
+</p>
+<p align="center">
+  <img src="https://github.com/pnrt/gesture-flow-public-assets/blob/main/sc_01.png" width=19%>
+  <img src="https://github.com/pnrt/gesture-flow-public-assets/blob/main/sc_02.png" width=19%>
+  <img src="https://github.com/pnrt/gesture-flow-public-assets/blob/main/sc_03.png" width=19%>
+  <img src="https://github.com/pnrt/gesture-flow-public-assets/blob/main/sc_04.png" width=19%>
+  <img src="https://github.com/pnrt/gesture-flow-public-assets/blob/main/sc_05.png" width=19%>
+</p>
+
+---
+
 ## 📫 Contact Me
 <img src="https://skillicons.dev/icons?i=gmail" height="24" align="absmiddle" alt="Skill Icons" /></a> contact@pankajrout.com  
 <img src="https://skillicons.dev/icons?i=linkedin" height="18" align="absmiddle" alt="Skill Icons" /></a> https://linkedin.com/in/pankaj-rout  

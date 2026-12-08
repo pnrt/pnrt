@@ -24,7 +24,7 @@ I have published production apps on Google Play and developed IoT and automation
 
 [![Languages](https://skillicons.dev/icons?i=c,cpp,kotlin,java,py,postgres&theme=dark)](https://skillicons.dev)
 [![Mobile & Desktop](https://skillicons.dev/icons?i=androidstudio,qt,firebase&theme=dark)](https://skillicons.dev)
-[![Backend & DevOps](https://skillicons.dev/icons?i=spring,docker,git,linux&theme=dark)](https://skillicons.dev)
+[![Backend & DevOps](https://skillicons.dev/icons?i=spring,docker,git,linux,rust&theme=dark)](https://skillicons.dev)
 
 ---
 <p align="center">
@@ -34,9 +34,11 @@ I have published production apps on Google Play and developed IoT and automation
 
 ---
 ## ⚒️ Working
+
 <p align="center">
-  Prixis One Android Embedded
+  Prixis One Android Embedded <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=androidstudio,kotlin,materialui,cpp," height="18" align="absmiddle" alt="Skill Icons" /></a>
 </p>
+
 <p align="left">
   <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-12-23-11_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
   <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-12-30-38_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
@@ -51,7 +53,7 @@ I have published production apps on Google Play and developed IoT and automation
 </p>
 
 <p align="center">
-  Inventory OS Android and Desktop
+  Inventory OS Desktop and Android <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=rust,androidstudio,kotlin,materialui" height="18" align="absmiddle" alt="Skill Icons" /></a>
 </p>
 <p align="left">
   <img src="https://raw.githubusercontent.com/pnrt/inventory-os-public-assets/refs/heads/main/Screenshot%202026-12-08%20110822.png" width="24%">

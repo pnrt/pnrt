@@ -167,9 +167,10 @@ Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.lexi
   <img src="https://raw.githubusercontent.com/pnrt/lexi-flow-public-assets/refs/heads/main/sc_03.png" width="32%">
 </p>
 <p align="left">
-  <img src="https://raw.githubusercontent.com/pnrt/lexi-flow-public-assets/refs/heads/main/sc_04.png" width="32%">
-  <img src="https://raw.githubusercontent.com/pnrt/lexi-flow-public-assets/refs/heads/main/sc_05.png" width="32%">
-  <img src="https://raw.githubusercontent.com/pnrt/lexi-flow-public-assets/refs/heads/main/sc_06.png" width="32%">
+  <img src="https://raw.githubusercontent.com/pnrt/lexi-flow-public-assets/refs/heads/main/sc_04.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/lexi-flow-public-assets/refs/heads/main/sc_05.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/lexi-flow-public-assets/refs/heads/main/sc_06.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/lexi-flow-public-assets/refs/heads/main/sc_07.png" width="24%">
 </p>
 
 ---

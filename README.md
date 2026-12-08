@@ -293,6 +293,27 @@ Download: https://github.com/pnrt/home-3-public/releases/
 
 ---
 
+### 🍌 Appr: Smart Grocery AI
+Appr: Smart Grocery AI
+About this app
+Smart Grocery is your ultimate solution to reduce food waste and save money on groceries. Our smart inventory system helps you keep track of what you have, when it expires, and what you can cook with it.
+
+KEY FEATURES:
+- Smart Expiration Tracking: Add your groceries with purchase and expiration dates. Get timely notifications before items expire.
+- AI-Powered Recipe Suggestions: Stuck with soon-to-expire ingredients? Ask our AI for delicious recipe ideas.
+- Comprehensive Inventory Management: Organize items by location (Fridge, Freezer, Pantry) and category.
+- Insightful Analytics: Understand your grocery habits with detailed statistics and health scores.
+- Privacy Focused: All your data stays on your device. We don't collect or sell your information.
+
+Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.smartgrocery
+
+<p align="left">
+  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/smart_grocery_banner.jpg" width=79%>
+  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/smart_grocery_sc.png" width=20%>
+</p>
+
+---
+
 ## 📫 Contact Me
 <img src="https://skillicons.dev/icons?i=gmail" height="24" align="absmiddle" alt="Skill Icons" /></a> contact@pankajrout.com  
 <img src="https://skillicons.dev/icons?i=linkedin" height="18" align="absmiddle" alt="Skill Icons" /></a> https://linkedin.com/in/pankaj-rout  

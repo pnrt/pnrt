@@ -120,12 +120,12 @@ iv. Toggle Mode: Visual ON/OFF state indicators with alternating command payload
 • Direct Bluetooth Communication: Works completely offline without needing active internet or external servers.
 • Privacy First: Your typed text, mouse gestures, and custom remote configurations stay 100% local on your phone.
 
-👉 MCU:
+MCU:
   - ESP32: https://github.com/pnrt/esp32-home-iot
 
-👉 Android Repo: https://github.com/pnrt/home-iot (🔒private)
+Android Repo: https://github.com/pnrt/home-iot (🔒private)
 
-👉 Play store: https://play.google.com/store/apps/details?id=com.pankajkumarrout.homeiot
+Download : https://play.google.com/store/apps/details?id=com.pankajkumarrout.homeiot
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/pnrt/home-iot-public-assets/refs/heads/main/sc1.png" width="24%">
@@ -171,6 +171,27 @@ Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.lexi
   <img src="https://raw.githubusercontent.com/pnrt/lexi-flow-public-assets/refs/heads/main/sc_05.png" width="32%">
   <img src="https://raw.githubusercontent.com/pnrt/lexi-flow-public-assets/refs/heads/main/sc_06.png" width="32%">
 </p>
+
+---
+
+### 💸 Money Mate: Expense Tracker
+Master your money with Money Mate, the ultimate personal finance tracker and budget app. We combine automated expense tracking, intelligent daily budgeting, and a unique "financial conscience" to help you spend smarter and save money.
+
+Whether you want to track your monthly budget, expose hidden subscriptions, or stop impulse buying, Money Mate is the only money manager you need.
+
+- Auto Expense Tracker (SMS Inspector)
+Stop logging receipts manually. Money Mate intercepts bank and UPI SMS messages to eliminate manual entry. It automatically detects the amount, the bank account used, and the merchant. Review and confirm your expenses with a single tap.
+- Dynamic Daily Budget Planner
+Monthly limits are hard to follow. We calculate a daily spending limit based on your remaining monthly budget and days left. If you overspend today, tomorrow's limit automatically adjusts downward to keep you on track. Treat your "Safe-to-Spend" number like a daily allowance to effortlessly save money.
+- Your Financial Conscience (Purchase Advisor)
+Have you ever wondered if you should really buy something? Money Mate acts as a financial conscience for big purchases. Before you buy, the app checks for a 3-month emergency buffer. It also starts a mandatory "waiting period" for luxury items to prevent impulsive buying. Wait for the tracker to turn green before you swipe!
+- Visual Money Manager & Analytics
+Financial Heatmap: See your spending health on a 30-day visual grid, showing green for savings and red for over-budget.
+Subscription Detector: The app automatically identifies recurring payments like Netflix or rent.
+Deep Insights: View your cash flow trends and category breakdowns with interactive charts.
+
+Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.apprsavemoney
+
 
 ---
 

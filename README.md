@@ -226,11 +226,29 @@ Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.appr
 
 ---
 
+### ⚡ Content Agent Qt: AI Social Media Orchestration Center
+This application is a fully automated, multi-agent AI system designed to scrape web content, research topics, write platform-optimized social media posts, and automatically publish them on your behalf.
+
+It features a sleek Streamlit web interface, a professional PySide6 Qt desktop application, and an independent continuous background worker that handles the exact timing of your publications.
+
+Key Features
+- Multi-LLM Engine: Seamlessly switch between OpenAI, Google Gemini, and local Ollama models on the fly.
+- AI Master Agent: Just type natural language commands (e.g., "Scrape this URL and schedule a post for X and LinkedIn tomorrow at 9 AM"). The Master Agent figures out which tools to use automatically.
+- Knowledge Vault: Ask the AI to research topics and it will store the findings permanently in your database for future reference.
+- Smart Scheduler & Database: A robust SQLite database holds your pending posts. You can expand posts to read them, or click the ✖ to delete them before they go live.
+- Background Cron Daemon: A completely separate background script continuously monitors the queue and publishes posts at the exact second they are due.
+- Live Status Monitor: The UI reads a "heartbeat" file to let you know if your background worker is active or offline, and includes a live error scanner so you never miss a failed post.
+- Professional Qt Desktop App: A native PySide6 application with dark/light themes, resizable panels, and system tray integration.
+
+Repo: https://github.com/pnrt/content-agent-qt
+
+---
+
 ### 📆 Social Media Scheduler (Qt C++) <img src="https://skillicons.dev/icons?i=cpp,qt,cmake,materialui" height="24" align="absmiddle" alt="Skill Icons" />
 - Desktop app to schedule posts automatically  
 - Built with Qt C++, REST APIs, scheduling engine  
 
-👉 Repo: https://github.com/pnrt/social-scheduler-cpp
+Repo: https://github.com/pnrt/social-scheduler-cpp
 
 <p align="left">
   <img src="https://github.com/pnrt/social-scheduler-cpp/blob/main/screenshots/dashboard_screen.png" width=32%>

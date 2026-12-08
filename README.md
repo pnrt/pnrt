@@ -293,7 +293,7 @@ Download: https://github.com/pnrt/home-3-public/releases/
 
 ---
 
-### 🍌 Appr: Smart Grocery AI
+### 🍌 Appr: Smart Grocery AI <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,materialui" height="24" align="absmiddle" alt="Skill Icons" />
 Appr: Smart Grocery AI
 About this app
 Smart Grocery is your ultimate solution to reduce food waste and save money on groceries. Our smart inventory system helps you keep track of what you have, when it expires, and what you can cook with it.

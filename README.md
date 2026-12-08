@@ -138,11 +138,11 @@ I have published production apps on Google Play and developed IoT and automation
 ---
 
 ## 📫 Contact Me
-- Email: contact@pankajrout.com  
-- LinkedIn: https://linkedin.com/in/pankaj-rout  
-- GitHub: https://github.com/pnrt  
-- Instagram: https://instagram.com/ipankajrout
-- X: https://x.com/ipankajrout
+<img src="https://skillicons.dev/icons?i=gmail" height="24" align="absmiddle" alt="Skill Icons" /></a> contact@pankajrout.com  
+<img src="https://skillicons.dev/icons?i=linkedin" height="18" align="absmiddle" alt="Skill Icons" /></a> https://linkedin.com/in/pankaj-rout  
+<img src="https://skillicons.dev/icons?i=github" height="18" align="absmiddle" alt="Skill Icons" /></a> https://github.com/pnrt  
+<img src="https://skillicons.dev/icons?i=instagram" height="18" align="absmiddle" alt="Skill Icons" /></a> https://instagram.com/ipankajrout <br>
+<img src="https://skillicons.dev/icons?i=twitter" height="18" align="absmiddle" alt="Skill Icons" /></a> https://x.com/ipankajrout
 
 ---
 

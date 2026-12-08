@@ -221,9 +221,9 @@ Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.appr
 👉 Repo: https://github.com/pnrt/social-scheduler-cpp
 
 <p align="left">
-  <img src="https://github.com/pnrt/social-scheduler-cpp/blob/main/screenshots/dashboard_screen.png" width=33%>
-  <img src="https://github.com/pnrt/social-scheduler-cpp/blob/main/screenshots/compose_screen.png" width=33%>
-  <img src="https://github.com/pnrt/social-scheduler-cpp/blob/main/screenshots/about_screen.png" width=33%>
+  <img src="https://github.com/pnrt/social-scheduler-cpp/blob/main/screenshots/dashboard_screen.png" width=32%>
+  <img src="https://github.com/pnrt/social-scheduler-cpp/blob/main/screenshots/compose_screen.png" width=32%>
+  <img src="https://github.com/pnrt/social-scheduler-cpp/blob/main/screenshots/about_screen.png" width=32%>
 </p>
 
 ---

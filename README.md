@@ -144,6 +144,26 @@ iv. Toggle Mode: Visual ON/OFF state indicators with alternating command payload
 
 ---
 
+### 🏫 Lexi Flow: Learn Words Smart <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,materialui" height="24" align="absmiddle" alt="Skill Icons" />
+Lexi Flow is your intelligent vocabulary learning companion that helps you expand your word knowledge through engaging, science-backed methods.
+
+KEY FEATURES:
+- Smart Flashcards: Swipe through vocabulary cards with definitions, examples, and pronunciation
+- Scan-to-Deck: Use your camera to instantly recognize and add words from books, papers, or screenshots
+- AI Smart Explanations: Get deep insights, memory tricks, and real-world examples for any word powered by Gemini AI
+- Gamified Learning: Enjoy jumble games that reinforce word retention in a fun way
+- Offline Access: Learn anytime, anywhere without internet connection
+- Progress Tracking: Monitor your learning journey with detailed statistics
+- Adaptive Learning: Algorithm adjusts to your learning pace and mastery level
+- Dictionary Search: Quick lookup of any word for instant learning
+- Spaced Repetition: Optimized review schedule based on your performance
+- Difficulty Levels: Words organized by complexity for structured learning
+
+Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.lexiflow
+
+
+---
+
 ### 🏠 Home Tenant Management App (Android)
 - Property & tenant management system  
 - Built with Kotlin, Jetpack Compose, Room, Firebase  

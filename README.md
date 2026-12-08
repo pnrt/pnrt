@@ -192,6 +192,17 @@ Deep Insights: View your cash flow trends and category breakdowns with interacti
 
 Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.apprsavemoney
 
+<p align="left">
+  <img src="https://raw.githubusercontent.com/pnrt/money-mate-public-assets/refs/heads/main/sc_01.png" width="32%">
+  <img src="https://raw.githubusercontent.com/pnrt/money-mate-public-assets/refs/heads/main/sc_02.png" width="32%">
+  <img src="https://raw.githubusercontent.com/pnrt/money-mate-public-assets/refs/heads/main/sc_03.png" width="32%">
+</p>
+<p align="left">
+  <img src="https://raw.githubusercontent.com/pnrt/money-mate-public-assets/refs/heads/main/sc_04.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/money-mate-public-assets/refs/heads/main/sc_05.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/money-mate-public-assets/refs/heads/main/sc_06.png" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/money-mate-public-assets/refs/heads/main/sc_07.png" width="24%">
+</p>
 
 ---
 

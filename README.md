@@ -282,6 +282,17 @@ A visual, no-code automation app for Android. Users wire together nodes — Blue
 
 ---
 
+### 🛖 Home3 — Free, Open-Source Property Management for Independent Landlords <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,materialui" height="24" align="absmiddle" alt="Skill Icons" />
+a free, open-source Android app for landlords who want something that actually respects their time and their data.
+
+Download: https://github.com/pnrt/home-3-public/releases/
+
+<p align="center">
+  <img src="https://github.com/pnrt/home-3-public/blob/main/bannerx1080.png" width=100%>
+</p>
+
+---
+
 ## 📫 Contact Me
 <img src="https://skillicons.dev/icons?i=gmail" height="24" align="absmiddle" alt="Skill Icons" /></a> contact@pankajrout.com  
 <img src="https://skillicons.dev/icons?i=linkedin" height="18" align="absmiddle" alt="Skill Icons" /></a> https://linkedin.com/in/pankaj-rout  

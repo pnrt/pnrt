@@ -6,7 +6,7 @@ I build real-world software and hardware systems including Android apps, embedde
 I have published production apps on Google Play and developed IoT and automation projects.
 
 #### Play Store: https://play.google.com/store/apps/dev?id=7281127899457246236
-#### Website: https://panakajrout.com
+#### Website: https://pankajrout.com
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z0S221LX0K)
 
@@ -217,11 +217,11 @@ Repo: https://github.com/pnrt/home-2 (private)
 Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.home2
 
 <p align="left">
-  <img src="https://pnrt.github.io/home-2-public-assets/screen_10_8.png" width="150">
-  <img src="https://pnrt.github.io/home-2-public-assets/screen_20.png" width="150">
-  <img src="https://pnrt.github.io/home-2-public-assets/screen_30.png" width="150">
-  <img src="https://pnrt.github.io/home-2-public-assets/screen_40.png" width="150">
-  <img src="https://pnrt.github.io/home-2-public-assets/screen_50.png" width="150">
+  <img src="https://pnrt.github.io/home-2-public-assets/screen_10_8.png" width="19%">
+  <img src="https://pnrt.github.io/home-2-public-assets/screen_20.png" width="19%">
+  <img src="https://pnrt.github.io/home-2-public-assets/screen_30.png" width="19%">
+  <img src="https://pnrt.github.io/home-2-public-assets/screen_40.png" width="19%">
+  <img src="https://pnrt.github.io/home-2-public-assets/screen_50.png" width="19%">
 </p>
 
 ---

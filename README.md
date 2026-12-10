@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Pankaj Kumar Rout (pnrt)
+# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="35" height="35" /> Hi, I'm Pankaj Kumar Rout (pnrt)
 
 🚀 Software Engineer | Embedded Systems | Android Developer | C/C++ | Python | Kotlin | STM32 | ESP32 | RP2040  
 

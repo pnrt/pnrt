@@ -43,7 +43,7 @@ I have published production apps on Google Play and developed IoT and automation
   <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-12-23-11_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
   <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-12-30-38_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
   <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-12-53-12_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
-  <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-13-08-91_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">
+  <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/prixis_one_sc_48.gif" width="24%">
 </p>
 <p align="left">
   <img src="https://raw.githubusercontent.com/pnrt/prixis-one-public-assets/refs/heads/main/Screenshot_2026-12-08-10-13-17-55_2d47469880ca27e2dbfeb2a9a934b47b.jpg.jpeg" width="24%">

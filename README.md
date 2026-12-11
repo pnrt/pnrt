@@ -325,3 +325,5 @@ Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.smar
 <p align="center">
   <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/promote.png" width=100%>
 </p>
+
+<img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/yeti_1024x256.gif" alt="🫈" width="100%" />

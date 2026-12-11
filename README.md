@@ -36,7 +36,7 @@ I have published production apps on Google Play and developed IoT and automation
 ## ⚒️ Working
 
 <p align="center">
-  Prixis One Android Embedded <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=androidstudio,kotlin,materialui,cpp," height="18" align="absmiddle" alt="Skill Icons" /></a>
+  Prixis One Android Embedded <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=androidstudio,kotlin,materialui,cpp,c" height="18" align="absmiddle" alt="Skill Icons" /></a> STM32 ESP32 BLE WIFI
 </p>
 
 <p align="left">

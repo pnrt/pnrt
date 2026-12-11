@@ -306,7 +306,7 @@ Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.smar
 
 ---
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis/master/Emojis/Travel%20and%20places/Star.png" alt="Waving Hand" width="25" height="25" /> If you like my work, consider starring the repositories!
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31f/512.gif" alt="🌟" width="25" height="25" /> If you like my work, consider starring the repositories!
 <p align="center">
   <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/imp_banner.png" width=100%>
 </p>

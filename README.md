@@ -311,17 +311,16 @@ Download: https://play.google.com/store/apps/details?id=com.pankajkumarrout.smar
   <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/cookie_phone_well.gif" width=100%>
 </p>
 <p align="left">
-  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/pnrt_512x512ModernLogog.png" width=13%>
-  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/logo_ele.png" width=13%>
-  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/POMO.jpg" width=13%>
-  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/green_ele_logo.jpg" width=13%>
-  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/leaf_logo.png" width=13%>
-  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/unis_logo2.png" width=13%>
-  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/white_sand_logo.png" width=13%>
+  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/pnrt_512x512ModernLogog.png" width=12%>
+  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/logo_ele.png" width=12%>
+  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/POMO.jpg" width=12%>
+  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/green_ele_logo.jpg" width=12%>
+  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/leaf_logo.png" width=12%>
+  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/unis_logo2.png" width=12%>
+  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/white_sand_logo.png" width=12%>
+  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/infinite_ui_logo.png" width=12%>
 </p>
-<p align="center">
-  <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/infinite_ui_logo.png" width=100%>
-</p>
+
 <p align="center">
   <img src="https://github.com/pnrt/pankaj-rout-public-assets/blob/main/promote.png" width=100%>
 </p>
